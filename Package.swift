@@ -13,9 +13,9 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/regulaforensics/FaceSDK-Swift-Package.git",
-                 exact: "8.4.5062"),
+                 exact: "8.5.5401"),
         .package(url: "https://github.com/regulaforensics/FaceCoreBasic-Swift-Package.git",
-                 exact: "8.4.2746")
+                 exact: "8.5.2926")
     ],
     targets: [
         .binaryTarget(
