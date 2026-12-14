@@ -2,8 +2,8 @@
 import PackageDescription
 
 // Rewritten by the release pipeline — keep each on its own line.
-let version = "1.3.2"
-let checksum = "b0ca7eacbbe6d48935efc591b64106ebda7b12b1fc5aa802cf2dd1a82a13272e"
+let version = "1.3.2-ios15"
+let checksum = "4f488fa50b20264eb29a927225194fe274f45df9e6c2968e5d24fc42dfe45030"
 
 let package = Package(
     name: "AbleIDSDK",
