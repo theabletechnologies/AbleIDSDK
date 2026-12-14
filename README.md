@@ -80,7 +80,7 @@ The Able ID SDK provides an error enumeration named **AbleIdLivenessError**, whi
    - **5. ableCompletionRequestError**<br/> - Failed to complete the request.
 
 ## Requirements
-iOS 17.0+ & Swift 5.9+ (Xcode 26 or later)
+iOS 15.6+ & Swift 5.9+ (Xcode 26 or later)
 
 ## Installation
 
@@ -92,13 +92,15 @@ In Xcode, go to **File ▸ Add Package Dependencies…** and enter:
 https://github.com/theabletechnologies/AbleIDSDK
 ```
 
+This iOS 15.6 build is published only as exact versions: set **Dependency Rule** to **Exact Version** and enter the version from the snippet below.
+
 Add the `AbleIDSDK` library product to your app target. Its dependencies are resolved automatically — do not add them manually.
 
 Or declare it in your own `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/theabletechnologies/AbleIDSDK.git", from: "1.3.2")
+    .package(url: "https://github.com/theabletechnologies/AbleIDSDK.git", exact: "1.3.2-ios15")
 ]
 ```
 

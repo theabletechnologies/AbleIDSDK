@@ -7,7 +7,7 @@ let checksum = "b0ca7eacbbe6d48935efc591b64106ebda7b12b1fc5aa802cf2dd1a82a13272e
 
 let package = Package(
     name: "AbleIDSDK",
-    platforms: [.iOS(.v17)],
+    platforms: [.iOS("15.6")],
     products: [
         .library(name: "AbleIDSDK", targets: ["AbleIDSDKWrapper"])
     ],
